@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Solitaire.Android/Solitaire.Android.csproj" />
+  <Project Path="Solitaire.Core/Solitaire.Core.csproj" />
+  <Project Path="Solitaire.Desktop/Solitaire.Desktop.csproj" />
+  <Project Path="Solitaire.iOS/Solitaire.iOS.csproj" />
+</Solution>
